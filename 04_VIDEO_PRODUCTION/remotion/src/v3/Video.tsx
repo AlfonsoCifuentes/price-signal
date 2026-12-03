@@ -108,7 +108,7 @@ export const Cover: React.FC<{w: number; h: number; lang: Lang; kind: 'thumb' | 
         {kind === 'og' && <div style={{position: 'absolute', right: m, top: 520 * k}}>
           <Stamp at={-20} size={26 * k} rotate={-5}>{es ? 'Prueba técnica → caso público' : 'Assessment → public case'}</Stamp>
         </div>}
-        <Mono size={(vertical ? 24 : 16) * k} style={{position: 'absolute', left: m, bottom: (vertical ? 330 : 40) * k, color: C.ink2}}>pricingdemo-alfonsocifuentes.vercel.app</Mono>
+        <Mono size={(vertical ? 24 : 16) * k} style={{position: 'absolute', left: m, bottom: (vertical ? 330 : 40) * k, color: C.ink2}}>{es ? 'price-signal.pages.dev/es' : 'price-signal.pages.dev'}</Mono>
       </Paper>
     </SceneCtx.Provider>
   );

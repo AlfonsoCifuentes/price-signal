@@ -352,9 +352,9 @@
     const media = ROOT + 'public/media/';
     const v = el('video', {controls: '', playsinline: '', preload: 'auto', poster: media + p.dataset.poster, 'aria-label': TXT.videoLabel});
     v.append(el('source', {src: media + p.dataset.video, type: 'video/mp4'}));
-    // the vertical cut has captions burned in, so its text track is offered but off by default
+    // both Spanish videos have captions burned in; the English walkthrough does not
     const track = el('track', {kind: 'captions', src: media + p.dataset.vtt, srclang: TXT.srclang, label: TXT.trackLabel});
-    if (!p.classList.contains('player-v')) track.setAttribute('default', '');
+    if (!p.classList.contains('player-v') && TXT.srclang !== 'es') track.setAttribute('default', '');
     v.append(track);
     v.append(document.createTextNode(TXT.noMp4));
     p.replaceChildren(v);

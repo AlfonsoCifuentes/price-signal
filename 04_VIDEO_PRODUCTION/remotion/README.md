@@ -32,4 +32,4 @@ Scripts: `../scripts/<video>.json` (source) and `.md` (readable, with real timin
 
 Code: `src/v3/core.tsx` (system, anchors, captions), `horizontal.tsx` (7 scenes), `vertical.tsx` (4 scenes), `Video.tsx` (audio, music ducking, stills), `Root.tsx` (compositions). All figures come from `src/v3/data.json`.
 
-Audio: narration by ElevenLabs synthetic voices (authorised by the author); music generated with ElevenLabs Music, normalised to −24 LUFS and ducked under speech. Voices and music are not covered by the repository's MIT / CC BY licences.
+Audio: the Spanish videos use the author's own recorded narration (`tools/own_voice.py` aligns the recordings to the script; `tools/verify_sync.py` and `tools/verify_final.py` check caption timing against the voice); the English videos use ElevenLabs synthetic voices (authorised by the author); music generated with ElevenLabs Music, normalised to −24 LUFS and ducked under speech. Voices and music are not covered by the repository's MIT / CC BY licences.

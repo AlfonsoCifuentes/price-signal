@@ -161,10 +161,10 @@ const VResult: React.FC = () => {
       <div style={{position: 'absolute', left: X, top: 330, width: W, opacity: inAt(f, a('web'), 14)}}>
         <Display size={70} style={{width: W}}>{t('Primero, la comparabilidad.', 'Comparability first.')}<br /><Soft color={C.magenta}>{t('Después, el precio.', 'Then, the price.')}</Soft></Display>
         <Label color={C.ink2} size={20} style={{marginTop: 60}}>{t('Caso completo, datos y fórmulas', 'Full case, data and formulas')}</Label>
-        <Mono size={31} style={{display: 'block', marginTop: 10, fontWeight: 600}}>pricingdemo-alfonsocifuentes<br />.vercel.app</Mono>
+        <Mono size={31} style={{display: 'block', marginTop: 10, fontWeight: 600}}>{t('price-signal.pages.dev/es', 'price-signal.pages.dev')}</Mono>
         <div style={{marginTop: 70, ...rise(f, a('sign'), 24)}}><Brand size={118} /></div>
         <Label color={C.ink2} size={15} style={{marginTop: 40, lineHeight: 1.6, opacity: inAt(f, a('sign', 24))}}>
-          {t('Datos ficticios · voz sintética (ElevenLabs)', 'Fictional data · synthetic voice (ElevenLabs)')}
+          {t('Datos ficticios · locución del autor', 'Fictional data · synthetic voice (ElevenLabs)')}
         </Label>
       </div>
     </>

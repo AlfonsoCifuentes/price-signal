@@ -486,13 +486,13 @@ const Close: React.FC = () => {
       <div style={{position: 'absolute', left: L, top: 500, width: 1500, height: 3, background: C.pink, transform: `scaleX(${prog(f, a('rule', 20), a('rule', 60))})`, transformOrigin: 'left'}} />
       <div style={{position: 'absolute', left: L, top: 560, ...rise(f, a('web'))}}>
         <Label color="#9fa2ad" size={20}>{t('Caso interactivo, datos, Excel y presentaciones', 'Interactive case, data, Excel and decks')}</Label>
-        <Mono size={40} style={{color: C.paper, display: 'block', marginTop: 12}}>pricingdemo-alfonsocifuentes.vercel.app</Mono>
+        <Mono size={40} style={{color: C.paper, display: 'block', marginTop: 12}}>{t('price-signal.pages.dev/es', 'price-signal.pages.dev')}</Mono>
       </div>
       <div style={{position: 'absolute', left: L, top: 720, ...rise(f, a('sign'), 24)}}>
         <Brand size={92} dark />
       </div>
       <Label color="#9fa2ad" size={17} style={{position: 'absolute', left: L, top: 900, width: 1500, lineHeight: 1.6, opacity: inAt(f, Math.min(a('sign', 30), end - 60))}}>
-        {t('Datos, títulos y precios ficticios · inspirado en una prueba técnica de selección · sin relación con ninguna editorial · voz sintética (ElevenLabs)',
+        {t('Datos, títulos y precios ficticios · inspirado en una prueba técnica de selección · sin relación con ninguna editorial · locución del autor',
           'Fictional data, titles and prices · inspired by a recruitment technical assessment · not affiliated with any publisher · synthetic voice (ElevenLabs)')}
       </Label>
     </>

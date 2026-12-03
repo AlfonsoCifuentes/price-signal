@@ -194,7 +194,7 @@ def build(video):
     (SUBS / f'{video}.vtt').write_text(vtt, encoding='utf-8', newline='\n')
     plain = '\n\n'.join(' '.join(t['display'] for t in parse(s['narration'])[1]) for s in script['scenes'])
     (SUBS / f'{video}.txt').write_text(f"{script['title']}\n\n{plain}\n", encoding='utf-8', newline='\n')
-    md = [f"# {script['title']} ({video})", '', f"Versión del guion {script['version']} · duración real {cursor / FPS:.1f} s · voz ElevenLabs ({script['lang']})", '']
+    md = [f"# {script['title']} ({video})", '', f"Versión del guion {script['version']} · duración real {cursor / FPS:.1f} s · {'voz del autor' if script['lang'] == 'es' else 'voz ElevenLabs'} ({script['lang']})", '']
     for sc, s in zip(scenes, script['scenes']):
         md += [f"## {sc['id']} · {s['kicker']} · {sc['from'] / FPS:.1f}–{(sc['from'] + sc['frames']) / FPS:.1f} s", '',
                '**Locución:** ' + ' '.join(t['display'] for t in parse(s['narration'])[1]), '', f"**Pantalla:** {s['screen']}", '']
